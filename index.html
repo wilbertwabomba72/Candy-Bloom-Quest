@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Candy Bloom Quest</title>
+  <meta name="description" content="Candy Bloom Quest is a colorful offline match puzzle game with 50 handcrafted-feeling levels, stars, goals, and relaxing candy-themed play.">
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #20b5ec;
+      --violet: #8244e8;
+      --pink: #f22791;
+      --orange: #ff7147;
+      --green: #27c86a;
+      --ink: #17243d;
+      --muted: #5d6d89;
+      --panel: rgba(255, 255, 255, 0.9);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-rounded, "Avenir Next", "Trebuchet MS", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 18% 16%, rgba(255, 255, 255, 0.24), transparent 18rem),
+        radial-gradient(circle at 78% 30%, rgba(255, 255, 255, 0.18), transparent 20rem),
+        linear-gradient(160deg, var(--blue) 0%, #3e83ee 52%, var(--violet) 100%);
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 44px 0 56px;
+    }
+
+    header {
+      color: white;
+      display: grid;
+      grid-template-columns: 1fr minmax(260px, 380px);
+      align-items: center;
+      gap: 36px;
+      min-height: 72vh;
+    }
+
+    h1 {
+      font-size: clamp(44px, 8vw, 88px);
+      line-height: 0.96;
+      margin: 0 0 20px;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      font-size: clamp(18px, 2.4vw, 26px);
+      line-height: 1.45;
+      margin: 0 0 28px;
+      max-width: 680px;
+      color: rgba(255, 255, 255, 0.92);
+      font-weight: 700;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .badges li {
+      border: 2px solid rgba(255, 255, 255, 0.34);
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-weight: 800;
+      color: white;
+    }
+
+    .phone {
+      width: min(100%, 360px);
+      margin-inline: auto;
+      border-radius: 36px;
+      border: 8px solid rgba(255, 255, 255, 0.38);
+      box-shadow: 0 28px 80px rgba(28, 32, 92, 0.32);
+      overflow: hidden;
+      background: #111;
+    }
+
+    .phone img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 8px;
+      padding: clamp(24px, 4vw, 42px);
+      margin-top: 24px;
+      box-shadow: 0 18px 50px rgba(30, 42, 100, 0.16);
+    }
+
+    h2 {
+      font-size: clamp(28px, 4vw, 44px);
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .feature {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      border-top: 6px solid var(--pink);
+    }
+
+    .feature:nth-child(2) {
+      border-top-color: var(--orange);
+    }
+
+    .feature:nth-child(3) {
+      border-top-color: var(--green);
+    }
+
+    .feature h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .feature p,
+    section p {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 17px;
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: rgba(255, 255, 255, 0.82);
+      padding-top: 24px;
+      font-weight: 700;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    @media (max-width: 760px) {
+      header {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 18px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>Candy Bloom Quest</h1>
+        <p class="lead">Match colorful candies, collect stars, and clear a growing trail of sweet puzzle goals across 50 offline levels.</p>
+        <ul class="badges" aria-label="Game highlights">
+          <li>Offline Play</li>
+          <li>50 Levels</li>
+          <li>Star Progress</li>
+          <li>Relaxing Sound</li>
+        </ul>
+      </div>
+      <div class="phone">
+        <img src="AppStoreAssets/iPhone_6_5/candy-bloom-quest-iphone-6-5-01.png" alt="Candy Bloom Quest main menu">
+      </div>
+    </header>
+
+    <section>
+      <h2>A bright candy puzzle for quick breaks</h2>
+      <p>Candy Bloom Quest is built for simple, satisfying match play. Swap candies, build sweet chains, reach the target score, and earn stars as each level gradually becomes more challenging.</p>
+      <div class="features">
+        <article class="feature">
+          <h3>Match and score</h3>
+          <p>Find smart swaps, create chains, and reach each level goal before your moves run out.</p>
+        </article>
+        <article class="feature">
+          <h3>Grow your progress</h3>
+          <p>Unlock 50 levels, save progress automatically, and return anytime for another round.</p>
+        </article>
+        <article class="feature">
+          <h3>Play your way</h3>
+          <p>Enjoy music and sound effects with easy switches, plus fully offline core gameplay.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
